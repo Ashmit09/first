@@ -87,7 +87,7 @@ const ProductTabs = () => {
               <h3 className="text-sm font-semibold mb-4 text-gray-800 truncate">
                 {item.title}
               </h3>
-              <button className="border border-red-600 text-red-600 hover:bg-red-600 hover:text-white px-4 py-2 rounded">
+              <button className="border border-cyan-600 text-cyan-600 hover:bg-cyan-600 hover:text-white px-4 py-2 rounded">
                 Chat Now
               </button>
             </div>
